@@ -5,6 +5,7 @@ byond-tracy glues together a byond server with the tracy profiler allowing you t
 ## supported byond versions
 | windows  | linux    |
 | -------- | -------- |
+| 516.1692 | 516.1692 |
 | 516.1691 | 516.1691 |
 | 516.1690 | 516.1690 |
 | 516.1689 | 516.1689 |
